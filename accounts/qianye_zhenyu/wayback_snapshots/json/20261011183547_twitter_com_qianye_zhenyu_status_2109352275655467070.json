@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1834507955804536833",
+    "conversation_id": "2109160282744373494",
+    "created_at": "2026-10-11T18:35:47.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T19:35:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109352275655467070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1819958281051541504",
+          "start": 0,
+          "username": "XinggeHess"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109352275655467070",
+    "in_reply_to_user_id": "1819958281051541504",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109160282744373494",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XinggeHess 我去居然刷到群友了！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 288,
+        "media_key": "3_2109160274876047360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUU-GF5aIAAYFR-.jpg",
+        "width": 1038
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1834507955804536833",
+        "conversation_id": "2109160282744373494",
+        "created_at": "2026-10-11T18:35:47.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T19:35:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109352275655467070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1819958281051541504",
+              "start": 0,
+              "username": "XinggeHess"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109352275655467070",
+        "in_reply_to_user_id": "1819958281051541504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109160282744373494",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XinggeHess 我去居然刷到群友了！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109160274876047360"
+          ]
+        },
+        "author_id": "1819958281051541504",
+        "conversation_id": "2109160282744373494",
+        "created_at": "2026-10-11T05:52:52.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:52:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109160282744373494"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/glBkqcBL8i",
+              "end": 76,
+              "expanded_url": "https://x.com/XinggeHess/status/2109160282744373494/photo/1",
+              "media_key": "3_2109160274876047360",
+              "start": 53,
+              "url": "https://t.co/glBkqcBL8i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109160282744373494",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109160274876047360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 161,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我前几天去刷二代AR15插画\n发现好像没几个比较好的\n然后昨天刚刷的\n我觉得这张蛮好的\n外网好像没有账号 https://t.co/glBkqcBL8i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-13T08:22:49.000Z",
+        "description": "困。。。\n18｜还在学画画的渣子画手\n何时才能化区为蝇呢。。。\n简介太麻烦就空着了\n神秘逃生舱：@zhaofas7009 （不定期更新练习",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 48,
+                "username": "zhaofas7009"
+              }
+            ]
+          }
+        },
+        "id": "1834507955804536833",
+        "is_identity_verified": false,
+        "location": "南极洲",
+        "most_recent_tweet_id": "2109352275655467070",
+        "name": "遷",
+        "pinned_tweet_id": "2095555302351364280",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834507955804536833/1787500335",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093743708206411778/z0IatQuU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1162,
+          "following_count": 3074,
+          "like_count": 48458,
+          "listed_count": 2,
+          "media_count": 209,
+          "tweet_count": 1550
+        },
+        "url": "",
+        "username": "qianye_zhenyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-04T04:47:39.000Z",
+        "description": "所有插画均可在小号观看                                               小号：@Ning28He13Yi11                                                  没尝试过抽烟跟喝酒等不良行为\n（🎨这是绘画帐号）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 76,
+                "start": 61,
+                "username": "Ning28He13Yi11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/112040378",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/112040378",
+                "start": 0,
+                "url": "https://t.co/LsulXRRQ3Y"
+              }
+            ]
+          }
+        },
+        "id": "1819958281051541504",
+        "is_identity_verified": false,
+        "location": "什么都不知道我也是",
+        "most_recent_tweet_id": "2109346698338451754",
+        "name": "Ning1宁3",
+        "pinned_tweet_id": "2109328259297296627",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1819958281051541504/1790978253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099510338211418112/eJbnUlv9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 445,
+          "following_count": 65,
+          "like_count": 141,
+          "listed_count": 5,
+          "media_count": 169,
+          "tweet_count": 412
+        },
+        "url": "https://t.co/LsulXRRQ3Y",
+        "username": "XinggeHess",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

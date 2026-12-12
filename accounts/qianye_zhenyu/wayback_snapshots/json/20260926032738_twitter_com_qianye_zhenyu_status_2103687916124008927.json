@@ -1,0 +1,390 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103687901196537856"
+      ]
+    },
+    "author_id": "1834507955804536833",
+    "conversation_id": "2103649142618923084",
+    "created_at": "2026-09-26T03:27:38.000Z",
+    "display_text_range": [
+      26,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T04:27:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103687916124008927"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1758508742780567552",
+          "start": 0,
+          "username": "qianxunchan"
+        },
+        {
+          "end": 26,
+          "id": "1699985068721082368",
+          "start": 13,
+          "username": "RX_Xron28390"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/14Ut9im8rz",
+          "end": 50,
+          "expanded_url": "https://x.com/qianye_zhenyu/status/2103687916124008927/photo/1",
+          "media_key": "3_2103687901196537856",
+          "start": 27,
+          "url": "https://t.co/14Ut9im8rz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103687916124008927",
+    "in_reply_to_user_id": "1758508742780567552",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2103687901196537856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103656649655529894",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qianxunchan @RX_Xron28390 https://t.co/14Ut9im8rz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 592,
+        "media_key": "3_2103687901196537856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTHNABUbUAAmNYy.jpg",
+        "width": 668
+      },
+      {
+        "height": 1033,
+        "media_key": "3_2103656647101218816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTGwkyvbgAAFzwD.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103687901196537856"
+          ]
+        },
+        "author_id": "1834507955804536833",
+        "conversation_id": "2103649142618923084",
+        "created_at": "2026-09-26T03:27:38.000Z",
+        "display_text_range": [
+          26,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T04:27:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103687916124008927"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            },
+            {
+              "end": 26,
+              "id": "1699985068721082368",
+              "start": 13,
+              "username": "RX_Xron28390"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/14Ut9im8rz",
+              "end": 50,
+              "expanded_url": "https://x.com/qianye_zhenyu/status/2103687916124008927/photo/1",
+              "media_key": "3_2103687901196537856",
+              "start": 27,
+              "url": "https://t.co/14Ut9im8rz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103687916124008927",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2103687901196537856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103656649655529894",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan @RX_Xron28390 https://t.co/14Ut9im8rz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103656647101218816"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2103649142618923084",
+        "created_at": "2026-09-26T01:23:23.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T02:23:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103656649655529894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1699985068721082368",
+              "start": 0,
+              "username": "RX_Xron28390"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XQ9uQAB8rZ",
+              "end": 42,
+              "expanded_url": "https://x.com/qianxunchan/status/2103656649655529894/photo/1",
+              "media_key": "3_2103656647101218816",
+              "start": 19,
+              "url": "https://t.co/XQ9uQAB8rZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103656649655529894",
+        "in_reply_to_user_id": "1699985068721082368",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103656647101218816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103649142618923084",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RX_Xron28390 怎么办😭 https://t.co/XQ9uQAB8rZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-13T08:22:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ZA",
+              "full_name": "South Africa",
+              "geo": {
+                "coordinates": [
+                  24.0,
+                  -29.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "困。。。\n18｜还在学画画的渣子画手，梦想变成源石虫（？\n简介太麻烦就空着了",
+        "id": "1834507955804536833",
+        "is_identity_verified": false,
+        "location": "南极洲",
+        "most_recent_tweet_id": "2103687916124008927",
+        "name": "遷",
+        "pinned_tweet_id": "2095555302351364280",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834507955804536833/1787500335",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093743708206411778/z0IatQuU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1164,
+          "following_count": 3073,
+          "like_count": 48300,
+          "listed_count": 2,
+          "media_count": 204,
+          "tweet_count": 1530
+        },
+        "url": "",
+        "username": "qianye_zhenyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2103669027256324232",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2685,
+          "following_count": 1255,
+          "like_count": 9328,
+          "listed_count": 9,
+          "media_count": 1198,
+          "tweet_count": 4846
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-08T03:16:52.000Z",
+        "description": "17岁在美宾洲男高/德拉无疑是美味的😋/战雷elb🇷🇺/apex/kards/崩/舟/洲/BF/卡丘\n蓝标会回fo的，或者私信（\n鉴证打咩",
+        "id": "1699985068721082368",
+        "is_identity_verified": false,
+        "location": "凡爾登，378號高地陣地，1916",
+        "most_recent_tweet_id": "2103649142618923084",
+        "name": "𝑇𝑦𝑟 𝑉𝑜𝑛 𝑊𝑒𝑙𝑡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699985068721082368/1772490472",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061669969558147072/IWw1uzlk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2016,
+          "following_count": 557,
+          "like_count": 15469,
+          "listed_count": 5,
+          "media_count": 1813,
+          "tweet_count": 11262
+        },
+        "url": "",
+        "username": "RX_Xron28390",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

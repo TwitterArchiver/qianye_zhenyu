@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1834507955804536833",
+    "conversation_id": "2124537110808207362",
+    "created_at": "2026-11-22T16:14:53.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T17:14:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124537110808207362"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhaofas7009/st…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/zhaofas7009/status/2124536814270644285",
+          "start": 8,
+          "url": "https://t.co/G64jZK8Ht9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124537110808207362",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124536814270644285",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "依旧被狠狠拷打 https://t.co/G64jZK8Ht9"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1834507955804536833",
+        "conversation_id": "2124537110808207362",
+        "created_at": "2026-11-22T16:14:53.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:14:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124537110808207362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhaofas7009/st…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/zhaofas7009/status/2124536814270644285",
+              "start": 8,
+              "url": "https://t.co/G64jZK8Ht9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124537110808207362",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124536814270644285",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "依旧被狠狠拷打 https://t.co/G64jZK8Ht9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2007077252387991552",
+        "conversation_id": "2124536814270644285",
+        "created_at": "2026-11-22T16:13:43.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:13:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124536814270644285"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1834507955804536833",
+              "start": 0,
+              "username": "qianye_zhenyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124536814270644285",
+        "in_reply_to_user_id": "1834507955804536833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@qianye_zhenyu \n哈哈这人是个煞笔啊都一个月过去了啥正经东西后没画\n妈的这人摸了一个月的鱼啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-13T08:22:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ZA",
+              "full_name": "South Africa",
+              "geo": {
+                "coordinates": [
+                  24.0,
+                  -29.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "困。。。\n18｜还在学画画的渣子画手\n我拉了一地。。\n神秘逃生舱：@zhaofas7009 （不定期更新练习",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 33,
+                "username": "zhaofas7009"
+              }
+            ]
+          }
+        },
+        "id": "1834507955804536833",
+        "is_identity_verified": false,
+        "location": "南极洲",
+        "most_recent_tweet_id": "2124537110808207362",
+        "name": "迁迁迁鵺（沉淀中）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834507955804536833/1794676732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122005382969143296/0g2c739j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1150,
+          "following_count": 3056,
+          "like_count": 48479,
+          "listed_count": 2,
+          "media_count": 216,
+          "tweet_count": 1580
+        },
+        "url": "",
+        "username": "qianye_zhenyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-02T13:11:36.000Z",
+        "description": "本体@qianye_zhenyu\n人如其名",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "qianye_zhenyu"
+              }
+            ]
+          }
+        },
+        "id": "2007077252387991552",
+        "is_identity_verified": false,
+        "location": "月球",
+        "most_recent_tweet_id": "2124536814270644285",
+        "name": "于是我成为了区王",
+        "pinned_tweet_id": "2007317408588214752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007077252387991552/1767364319",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121653065941917696/UUX8ee2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 165,
+          "like_count": 1201,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 76
+        },
+        "url": "",
+        "username": "zhaoFas7009",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122802238506897408"
+      ],
+      "media_source_tweet_id": [
+        "2122802253648253146"
+      ]
+    },
+    "author_id": "1834507955804536833",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123041941604745426",
+    "created_at": "2026-11-18T13:13:37.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T14:13:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123041941604745426"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 26,
+          "tag": "GirlsFrontline2"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1819958281051541504",
+          "start": 3,
+          "username": "XinggeHess"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ni8Paq6UxZ",
+          "end": 66,
+          "expanded_url": "https://x.com/XinggeHess/status/2122802253648253146/photo/1",
+          "media_key": "3_2122802238506897408",
+          "start": 43,
+          "url": "https://t.co/ni8Paq6UxZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123041941604745426",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "3_2122802238506897408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 152
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122802253648253146",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XinggeHess: destroyer\n#GirlsFrontline2 https://t.co/ni8Paq6UxZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1802,
+        "media_key": "3_2122802238506897408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXW1Y4qbkAAjpN3.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122802238506897408"
+          ],
+          "media_source_tweet_id": [
+            "2122802253648253146"
+          ]
+        },
+        "author_id": "1834507955804536833",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123041941604745426",
+        "created_at": "2026-11-18T13:13:37.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:13:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123041941604745426"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 26,
+              "tag": "GirlsFrontline2"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1819958281051541504",
+              "start": 3,
+              "username": "XinggeHess"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ni8Paq6UxZ",
+              "end": 66,
+              "expanded_url": "https://x.com/XinggeHess/status/2122802253648253146/photo/1",
+              "media_key": "3_2122802238506897408",
+              "start": 43,
+              "url": "https://t.co/ni8Paq6UxZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123041941604745426",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2122802238506897408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 152
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122802253648253146",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XinggeHess: destroyer\n#GirlsFrontline2 https://t.co/ni8Paq6UxZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122802238506897408"
+          ]
+        },
+        "author_id": "1819958281051541504",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122802253648253146",
+        "created_at": "2026-11-17T21:21:11.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T22:21:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122802253648253146"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 10,
+              "tag": "GirlsFrontline2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ni8Paq6UxZ",
+              "end": 50,
+              "expanded_url": "https://x.com/XinggeHess/status/2122802253648253146/photo/1",
+              "media_key": "3_2122802238506897408",
+              "start": 27,
+              "url": "https://t.co/ni8Paq6UxZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122802253648253146",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2122802238506897408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 93,
+          "impression_count": 7034,
+          "like_count": 716,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 152
+        },
+        "reply_settings": "everyone",
+        "text": "destroyer\n#GirlsFrontline2 https://t.co/ni8Paq6UxZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-13T08:22:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ZA",
+              "full_name": "South Africa",
+              "geo": {
+                "coordinates": [
+                  24.0,
+                  -29.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "困。。。\n18｜还在学画画的渣子画手\n咱啥也不是\n神秘逃生舱：@zhaofas7009 （不定期更新练习",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 31,
+                "username": "zhaofas7009"
+              }
+            ]
+          }
+        },
+        "id": "1834507955804536833",
+        "is_identity_verified": false,
+        "location": "南极洲",
+        "most_recent_tweet_id": "2123041941604745426",
+        "name": "遷",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834507955804536833/1794676732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122005382969143296/0g2c739j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1155,
+          "following_count": 3065,
+          "like_count": 48486,
+          "listed_count": 2,
+          "media_count": 215,
+          "tweet_count": 1578
+        },
+        "url": "",
+        "username": "qianye_zhenyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-04T04:47:39.000Z",
+        "description": "确保生活才有可能去画\n所有插画均在📁小号：@Ning28He13Yi11",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 21,
+                "username": "Ning28He13Yi11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/112040378",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/112040378",
+                "start": 0,
+                "url": "https://t.co/LsulXRRQ3Y"
+              }
+            ]
+          }
+        },
+        "id": "1819958281051541504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123029253507928469",
+        "name": "𝙉𝙞𝙣𝙜1宁3",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1819958281051541504/1794261556",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117091076288708608/IK29SAp0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 546,
+          "following_count": 3,
+          "like_count": 152,
+          "listed_count": 5,
+          "media_count": 80,
+          "tweet_count": 299
+        },
+        "url": "https://t.co/LsulXRRQ3Y",
+        "username": "XinggeHess",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

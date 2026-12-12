@@ -1,0 +1,698 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128099173488865280"
+      ],
+      "media_source_tweet_id": [
+        "2128099188345086222"
+      ]
+    },
+    "author_id": "1834507955804536833",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897789013393420",
+          "name": "Strategy games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900085583577097",
+          "name": "Idol games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "2128361784453251438",
+    "created_at": "2026-12-03T05:32:47.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T06:32:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128361784453251438"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1269212284494045185",
+          "start": 3,
+          "username": "Mean_While_MW"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/W7bx0AFmRw",
+          "end": 111,
+          "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/1",
+          "media_key": "3_2128099173488865280",
+          "start": 88,
+          "url": "https://t.co/W7bx0AFmRw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128361784453251438",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128099173488865280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 899
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128099188345086222",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @Mean_While_MW: 解禁了发发，很荣幸能参与明日方舟7.5周年印象曲《Когда душе твоей больно》 中的部分内容绘制，感谢项目组的指导🙇 https://t.co/W7bx0AFmRw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 399,
+        "media_key": "3_2128099173488865280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiG7FKbMAACVOM.jpg",
+        "width": 1024
+      },
+      {
+        "height": 399,
+        "media_key": "3_2128099173509758976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiG7FPaAAAap6m.jpg",
+        "width": 1024
+      },
+      {
+        "height": 399,
+        "media_key": "3_2128099173484601345",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiG7FJaIAEajr6.jpg",
+        "width": 1024
+      },
+      {
+        "height": 399,
+        "media_key": "3_2128099173497270272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiG7FMbcAABL3R.jpg",
+        "width": 1024
+      },
+      {
+        "height": 399,
+        "media_key": "3_2128099173505564672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiG7FOaAAAMrGb.jpg",
+        "width": 1024
+      },
+      {
+        "height": 399,
+        "media_key": "3_2128099173526568961",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiG7FTagAEU1w4.jpg",
+        "width": 1024
+      },
+      {
+        "height": 399,
+        "media_key": "3_2128099173543419904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiG7FXboAAg31i.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128099173488865280"
+          ],
+          "media_source_tweet_id": [
+            "2128099188345086222"
+          ]
+        },
+        "author_id": "1834507955804536833",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2128361784453251438",
+        "created_at": "2026-12-03T05:32:47.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T06:32:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128361784453251438"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1269212284494045185",
+              "start": 3,
+              "username": "Mean_While_MW"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/W7bx0AFmRw",
+              "end": 111,
+              "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/1",
+              "media_key": "3_2128099173488865280",
+              "start": 88,
+              "url": "https://t.co/W7bx0AFmRw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128361784453251438",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128099173488865280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 899
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128099188345086222",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @Mean_While_MW: 解禁了发发，很荣幸能参与明日方舟7.5周年印象曲《Когда душе твоей больно》 中的部分内容绘制，感谢项目组的指导🙇 https://t.co/W7bx0AFmRw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128099173488865280",
+            "3_2128099173509758976",
+            "3_2128099173484601345",
+            "3_2128099173497270272",
+            "3_2128099173505564672",
+            "3_2128099173526568961",
+            "3_2128099173543419904"
+          ]
+        },
+        "author_id": "1269212284494045185",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2128099188345086222",
+        "created_at": "2026-12-02T12:09:19.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:09:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128099188345086222"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/W7bx0AFmRw",
+              "end": 92,
+              "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/1",
+              "media_key": "3_2128099173488865280",
+              "start": 69,
+              "url": "https://t.co/W7bx0AFmRw"
+            },
+            {
+              "display_url": "pic.x.com/W7bx0AFmRw",
+              "end": 92,
+              "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/2",
+              "media_key": "3_2128099173509758976",
+              "start": 69,
+              "url": "https://t.co/W7bx0AFmRw"
+            },
+            {
+              "display_url": "pic.x.com/W7bx0AFmRw",
+              "end": 92,
+              "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/3",
+              "media_key": "3_2128099173484601345",
+              "start": 69,
+              "url": "https://t.co/W7bx0AFmRw"
+            },
+            {
+              "display_url": "pic.x.com/W7bx0AFmRw",
+              "end": 92,
+              "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/4",
+              "media_key": "3_2128099173497270272",
+              "start": 69,
+              "url": "https://t.co/W7bx0AFmRw"
+            },
+            {
+              "display_url": "pic.x.com/W7bx0AFmRw",
+              "end": 92,
+              "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/5",
+              "media_key": "3_2128099173505564672",
+              "start": 69,
+              "url": "https://t.co/W7bx0AFmRw"
+            },
+            {
+              "display_url": "pic.x.com/W7bx0AFmRw",
+              "end": 92,
+              "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/6",
+              "media_key": "3_2128099173526568961",
+              "start": 69,
+              "url": "https://t.co/W7bx0AFmRw"
+            },
+            {
+              "display_url": "pic.x.com/W7bx0AFmRw",
+              "end": 92,
+              "expanded_url": "https://x.com/Mean_While_MW/status/2128099188345086222/photo/7",
+              "media_key": "3_2128099173543419904",
+              "start": 69,
+              "url": "https://t.co/W7bx0AFmRw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128099188345086222",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128099173488865280"
+          },
+          {
+            "media_key": "3_2128099173509758976"
+          },
+          {
+            "media_key": "3_2128099173484601345"
+          },
+          {
+            "media_key": "3_2128099173497270272"
+          },
+          {
+            "media_key": "3_2128099173505564672"
+          },
+          {
+            "media_key": "3_2128099173526568961"
+          },
+          {
+            "media_key": "3_2128099173543419904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 673,
+          "impression_count": 71369,
+          "like_count": 4896,
+          "quote_count": 17,
+          "reply_count": 0,
+          "retweet_count": 899
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "解禁了发发，很荣幸能参与明日方舟7.5周年印象曲《Когда душе твоей больно》 中的部分内容绘制，感谢项目组的指导🙇 https://t.co/W7bx0AFmRw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-13T08:22:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "ZA",
+              "full_name": "South Africa",
+              "geo": {
+                "coordinates": [
+                  24.0,
+                  -29.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "困。。。\n18｜还在学画画的渣子画手\n我拉了一地。。\n神秘逃生舱：@zhaofas7009 （不定期更新练习",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 33,
+                "username": "zhaofas7009"
+              }
+            ]
+          }
+        },
+        "id": "1834507955804536833",
+        "is_identity_verified": false,
+        "location": "南极洲",
+        "most_recent_tweet_id": "2128361784453251438",
+        "name": "迁迁迁鵺（沉淀中）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834507955804536833/1794676732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122005382969143296/0g2c739j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1142,
+          "following_count": 3049,
+          "like_count": 48476,
+          "listed_count": 2,
+          "media_count": 218,
+          "tweet_count": 1588
+        },
+        "url": "",
+        "username": "qianye_zhenyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-06T10:19:33.000Z",
+        "description": "=Mean 不常在，画自己喜欢的/中文/My English sucks but I don't car",
+        "id": "1269212284494045185",
+        "is_identity_verified": false,
+        "location": "People's Republic of China",
+        "most_recent_tweet_id": "2128099188345086222",
+        "name": "Mean_While_",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1535107765944758272/teQPpVwr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13374,
+          "following_count": 105,
+          "like_count": 35,
+          "listed_count": 27,
+          "media_count": 30,
+          "tweet_count": 107
+        },
+        "url": "",
+        "username": "Mean_While_MW",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
